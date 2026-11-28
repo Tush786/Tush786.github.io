@@ -53,27 +53,28 @@
 
   <section class="home" id="home">
 
-    <div class="home-content" id="Profile" style="margin-bottom: 120px;">
-      <h3>Hello, it's Me</h3>
+    <div class="home-content" id="Profile">
+      <p class="hero-kicker"><span></span> Full-stack developer <b>·</b> Nagpur, India</p>
+      <h3 class="hero-greeting">Hello, I'm</h3>
+      <h1 id="user-detail-name">Tushar <span>Sapate</span></h1>
+      <h3 class="hero-role">I'm a <span class="multiple-text"></span></h3>
+      <p class="hero-summary">Thoughtful interfaces, dependable applications, and the details that make a product feel right.</p>
 
-      <h1 id="user-detail-name">Tushar Sapate</h1>
-      <h3>And I'm a <br><span class="multiple-text"></span></h3>
-
-      <div class="social-media">
-        <a href="https://github.com/Tush786/"><i class='bx bxl-github'></i></a>
-        <a href="https://www.linkedin.com/in/tushar-sapate/"><i class='bx bxl-linkedin'></i></a>
+      <div class="hero-actions">
+        <div class="social-media">
+          <a href="https://github.com/Tush786/" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer"><i class='bx bxl-github'></i></a>
+          <a href="https://www.linkedin.com/in/tushar-sapate/" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        <div id="resume-button-2">
+          <a href="./Resume/Tushar_Sapate_Software_Engineer.Resume.pdf" target="_blank" id="resume-link-2" class="button"
+            download="Tushar_Sapate_Software_Engineer.Resume.pdf">View resume <i class='bx bxs-download'></i></a>
+        </div>
       </div>
-
-      <li id="resume-button-2">
-        <a href="./Resume/Tushar_Sapate_Software_Engineer.Resume.pdf" target="_blank" id="resume-link-2" class="button"
-          download=",/Resume/Tushar_Sapate_Software_Engineer.Resume.pdf">Resume<i class='bx bxs-download'></i></a>
-      </li>
-
-
     </div>
 
     <div class="home-image">
-      <img class="home-img" src="./Images/WhatsApp Image 2023-10-12 at 17.16.51_eeec6952.jpg" alt="profile-pic" />
+      <img class="home-img" src="./Images/WhatsApp Image 2023-10-12 at 17.16.51_eeec6952.jpg" alt="Tushar Sapate" />
+      <span class="portrait-caption">Building useful things <i class='bx bx-code-alt'></i></span>
     </div>
 
     <img
@@ -90,21 +91,22 @@
 
   <!--** About Section ** -->
 
-  <section id="about" class="about section" style="min-height: 45vh;">
+  <section id="about" class="about section">
 
     <h2 class="heading"><i class='bx bx-user'></i>About
       <span>Me!</span>
-      <div class="about-content">
-        <h3>I'm <span>Tushar</span></h3>
-        <h3>Full-stack web Developer</h3>
-        <p id="user-detail-intro">
-          I'm Tushar Sapate, a creative full-stack web developer from Nagpur,Maharashtra, India. With a Bachelor of
-          Engineering
-          degree, I'm skilled in HTML, CSS, JavaScript,React js,Redux NodeJS, Express, and MongoDB. Crafting visually
-          appealing websites excites me, and I aspire to contribute to the web development community, making a positive
-          impact on the world through technology.
-        </p>
-      </div>
+    </h2>
+    <div class="about-content">
+      <h3>I'm <span>Tushar</span></h3>
+      <h3>Full-stack web Developer</h3>
+      <p id="user-detail-intro">
+        I'm Tushar Sapate, a creative full-stack web developer from Nagpur,Maharashtra, India. With a Bachelor of
+        Engineering
+        degree, I'm skilled in HTML, CSS, JavaScript,React js,Redux NodeJS, Express, and MongoDB. Crafting visually
+        appealing websites excites me, and I aspire to contribute to the web development community, making a positive
+        impact on the world through technology.
+      </p>
+    </div>
   </section>
 
   <!-- ** About Section End ** -->
@@ -846,30 +848,24 @@
       <span class="span">Statistics</span>
     </h2>
     <div class="container">
-
-
       <div>
         <div class="react-activity-calendar calendar" style="width: 100%;">
           Loading the data just for you.
         </div>
-        <br />
-        <div align="center" class="stats">
-          <a href="https://github.com/Tush786">
+        <div class="stats">
+          <a class="github-stat-link" href="https://github.com/Tush786" target="_blank" rel="noopener noreferrer" aria-label="GitHub contribution streak">
             <img id="github-streak-stats"
               src="https://github-readme-streak-stats.herokuapp.com/?user=Tush786&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"
-              alt="" />
-            <br />
-            <br />
-
+              alt="GitHub contribution streak statistics" />
+          </a>
+          <a class="github-stat-link" href="https://github.com/Tush786" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile statistics">
             <img id="github-stats-card"
-              src="https://github-readme-stats.vercel.app/api?username=Tush786&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" />
-
-            <br />
-            <br />
-
-            <img
-              src="https://github-readme-stats.vercel.app/api/top-langs?username=Tush786&show_icons=true&locale=en&layout=compact&theme=react&hide_border=true&bg_color=0D1117"
-              id="github-top-langs" />
+              src="https://github-readme-stats.vercel.app/api?username=Tush786&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117"
+              alt="GitHub profile statistics" />
+          </a>
+          <a class="github-stat-link" href="https://github.com/Tush786" target="_blank" rel="noopener noreferrer" aria-label="GitHub top languages">
+            <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Tush786&show_icons=true&locale=en&layout=compact&theme=react&hide_border=true&bg_color=0D1117"
+              id="github-top-langs" alt="Most used programming languages on GitHub" />
           </a>
         </div>
       </div>
@@ -879,28 +875,34 @@
   <!-- GitHub ends -->
 
   <div id="contact">
-    <h2 style="margin-bottom: -20px; padding-top: 20px;" class="heading">Contact
-      <span>Me</span>
-    </h2>
-    <div class="contact_me">
-      <p id="contact-phone">Contact Number - +91 7709499326</p>
-      <p>
-      <p id="contact-email"> <a href="mailto:rajtupe987@gmail.com"></a>
-        Email Address-tusharsapate34@gmail.com
-      </p>
-      </p>
-      <p>Address- Nagpur, Maharashtra-440034</p>
-
-      <div>
-        <a class="project-link linkdk" id="contact-linkedin" target="_blank"
-          href="https://www.linkedin.com/in/tushar-sapate/"><i style="font-size: 40px" class='bx bxl-linkedin'
-            aria-hidden="true"></i></a>
-
-        <a class="project-link linkd" id="contact-github" target="_blank" href="https://github.com/Tush786/"><i
-            style="font-size: 40px" class='bx bxl-github' aria-hidden="true"></i></a>
-
-        <a class="project-link linkd" href="mailto:tusharsapate34@gmail.com.com" target="_blank"><i
-            style="font-size: 40px" class='bx bx-envelope' aria-hidden="true"></i></a>
+    <div class="contact-layout">
+      <div class="contact-copy">
+        <p class="contact-kicker"><span></span> Let's connect</p>
+        <h2 class="contact-title">Let's build<br><span>something great.</span></h2>
+        <p class="contact-intro">Open to conversations about software engineering, collaboration, and interesting projects.</p>
+      </div>
+      <div class="contact-details-wrap">
+        <p class="contact-label">Contact details</p>
+        <div class="contact-details">
+          <a class="contact-detail" id="contact-phone" href="tel:+917709499326">
+            <span class="contact-icon"><i class='bx bx-phone' aria-hidden="true"></i></span>
+            <span class="contact-detail-copy"><small>Phone</small>+91 7709499326</span>
+          </a>
+          <a class="contact-detail" id="contact-email" href="mailto:tusharsapate34@gmail.com">
+            <span class="contact-icon"><i class='bx bx-envelope' aria-hidden="true"></i></span>
+            <span class="contact-detail-copy"><small>Email</small>tusharsapate34@gmail.com</span>
+          </a>
+          <p class="contact-detail">
+            <span class="contact-icon"><i class='bx bx-map' aria-hidden="true"></i></span>
+            <span class="contact-detail-copy"><small>Location</small>Nagpur, Maharashtra 440034</span>
+          </p>
+        </div>
+        <p class="contact-label contact-social-label">Find me online</p>
+        <nav class="contact-socials" aria-label="Social profiles">
+          <a class="project-link" id="contact-linkedin" href="https://www.linkedin.com/in/tushar-sapate/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><i class='bx bxl-linkedin' aria-hidden="true"></i></a>
+          <a class="project-link" id="contact-github" href="https://github.com/Tush786/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><i class='bx bxl-github' aria-hidden="true"></i></a>
+          <a class="project-link" id="contact-leetcode" href="https://leetcode.com/u/tusharsapate34/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode profile" title="LeetCode"><i class='bx bx-code-alt' aria-hidden="true"></i></a>
+        </nav>
       </div>
     </div>
   </div>

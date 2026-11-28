@@ -100,8 +100,8 @@
     }
   
     section {
-      min-height: 70vh;
-      padding: 10rem 9% 2rem;
+      min-height: auto;
+      padding: 6rem 9% 4rem;
     }
     
   .header {
@@ -348,6 +348,10 @@
       /* border: solid red; */
       /* height: 5%; */
     }
+
+    #about .heading {
+      margin-bottom: 2rem;
+    }
     
     .heading {
       text-align: center;
@@ -376,12 +380,12 @@
    
     section.skills {
       background: var(--bg-oxford-blue-2);
-      padding: 10rem 9% 6rem;
+      padding: 6rem 9% 4rem;
       position: relative;
     }
 
     section.skills .heading {
-      margin-bottom: 5rem;
+      margin-bottom: 3.5rem;
     }
 
     section.skills .heading i {
@@ -576,12 +580,12 @@
 
     section.experience {
       background: var(--bg-oxford-blue-2);
-      padding: 10rem 9% 6rem;
+      padding: 6rem 9% 4rem;
       position: relative;
     }
 
     section.experience .heading {
-      margin-bottom: 5rem;
+      margin-bottom: 3.5rem;
     }
 
     section.experience .heading i {
@@ -852,13 +856,13 @@
     \*-----------------------------------*/
     
     section.project {
-      background: var(--bg-oxford-blue);
-      padding: 10rem 9% 6rem;
+      background: var(--bg-oxford-blue-2);
+      padding: 6rem 9% 4rem;
       position: relative;
     }
 
     section.project .heading {
-      margin-bottom: 5.5rem;
+      margin-bottom: 3.5rem;
     }
 
     section.project .heading i {
@@ -872,11 +876,11 @@
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 4.5rem;
+      gap: 3.5rem;
     }
 
     .project-showcase-card {
-      background: var(--bg-oxford-blue-2);
+      background: var(--bg-oxford-blue);
       border: .18rem solid var(--border-prussian-blue);
       border-radius: 2.2rem;
       box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
@@ -1375,7 +1379,7 @@
         margin-top: 1rem;
       }
       section {
-        padding: 10rem 4% 2rem;
+        padding: 6rem 4% 4rem;
       }
       .skills-categories-grid,
       .skills-competencies-grid {
@@ -1383,13 +1387,13 @@
         gap: 2rem;
       }
       section.skills {
-        padding-bottom: 7rem;
+        padding-bottom: 4rem;
       }
       section.experience {
-        padding-bottom: 7rem;
+        padding-bottom: 4rem;
       }
       section.project {
-        padding-bottom: 7rem;
+        padding-bottom: 4rem;
       }
       .project-showcase-card,
       .project-showcase-card:nth-child(even) {
@@ -1600,8 +1604,8 @@
       }
 
       section {
-        min-height: 70vh;
-        padding: 10rem 9% 2rem;
+        min-height: auto;
+        padding: 6rem 5% 4rem;
     }
       
     }
@@ -1616,3 +1620,538 @@
       margin: 0 auto;
       display: none;
   }
+
+    /* Portfolio hero */
+    #home.home {
+      position: relative;
+      isolation: isolate;
+      min-height: 100svh;
+      padding: 13rem 9% 7rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(30rem, 0.9fr);
+      align-items: center;
+      gap: 7rem;
+      overflow: hidden;
+      border: 0;
+      border-bottom: 1px solid rgba(221, 90, 221, 0.45);
+      background: radial-gradient(ellipse at 12% 78%, rgba(0, 238, 255, 0.09), transparent 38%), #050607;
+    }
+
+    #home .home-content {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      max-width: 62rem;
+    }
+
+    .hero-kicker {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+      color: #aab4c2;
+      font-size: 1.35rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .hero-kicker span {
+      width: 0.85rem;
+      height: 0.85rem;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: var(--main-color);
+      box-shadow: 0 0 1.2rem rgba(0, 238, 255, 0.75);
+    }
+
+    .hero-kicker b {
+      color: var(--bg-carolina-blue);
+    }
+
+    #home .hero-greeting {
+      margin-bottom: 0.8rem;
+      color: #e2e8f0;
+      font-size: 2.6rem;
+      font-weight: 500;
+    }
+
+    #home #user-detail-name {
+      margin-bottom: 1.4rem;
+      font-size: 7.2rem;
+      line-height: 1.05;
+    }
+
+    #home #user-detail-name span {
+      color: var(--bg-carolina-blue);
+    }
+
+    #home .hero-role {
+      margin-bottom: 1.8rem;
+      font-size: 3rem;
+      line-height: 1.3;
+    }
+
+    #home .hero-role .multiple-text {
+      color: var(--bg-carolina-blue);
+    }
+
+    .hero-summary {
+      max-width: 48rem;
+      color: #aab4c2;
+      font-size: 1.7rem;
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 2.2rem;
+      margin-top: 3.2rem;
+    }
+
+    #home .social-media {
+      display: flex;
+      gap: 1.1rem;
+    }
+
+    #home .social-media a {
+      width: 4.8rem;
+      height: 4.8rem;
+      margin: 0;
+      border-color: rgba(221, 90, 221, 0.75);
+      font-size: 2.2rem;
+    }
+
+    #home #resume-button-2 {
+      list-style: none;
+    }
+
+    #home .button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+      min-height: 4.8rem;
+      padding: 1rem 2.2rem;
+      border: 1px solid rgba(221, 90, 221, 0.8);
+      border-radius: 0.6rem;
+      background: var(--bg-carolina-blue);
+      box-shadow: 0 0 2rem rgba(221, 90, 221, 0.22);
+      color: #111;
+      font-size: 1.55rem;
+      letter-spacing: 0;
+    }
+
+    #home .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 2.5rem rgba(221, 90, 221, 0.4);
+    }
+
+    .home-image {
+      position: relative;
+      isolation: isolate;
+      justify-self: center;
+      width: min(100%, 34rem);
+    }
+
+    .home-image::before {
+      position: absolute;
+      z-index: -1;
+      inset: 1.6rem -1.6rem -1.6rem 1.6rem;
+      border: 1px solid rgba(0, 238, 255, 0.55);
+      border-radius: 48% 48% 0.4rem 0.4rem;
+      content: '';
+    }
+
+    #home .home-img {
+      display: block;
+      width: 100%;
+      max-width: none;
+      height: auto;
+      aspect-ratio: 0.82;
+      margin: 0;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 48% 48% 0.4rem 0.4rem;
+      object-fit: cover;
+      object-position: center 24%;
+      box-shadow: 0 2.5rem 7rem rgba(0, 0, 0, 0.48);
+      animation: none;
+    }
+
+    .portrait-caption {
+      position: absolute;
+      right: -1.6rem;
+      bottom: 2.4rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.2rem 1.5rem;
+      border-left: 2px solid var(--main-color);
+      background: rgba(13, 17, 22, 0.94);
+      color: #f8fafc;
+      font-size: 1.3rem;
+    }
+
+    .portrait-caption i {
+      color: var(--bg-carolina-blue);
+      font-size: 1.8rem;
+    }
+
+    @media (max-width: 991px) {
+      #home.home {
+        gap: 4rem;
+        padding-right: 6%;
+        padding-left: 6%;
+      }
+
+      #home #user-detail-name {
+        font-size: 6.2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      #home.home {
+        min-height: auto;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 5rem;
+        padding: 12rem 8% 7rem;
+      }
+
+      #home .home-content {
+        max-width: 58rem;
+        margin-inline: auto;
+      }
+
+      #home #user-detail-name {
+        font-size: 5.8rem;
+      }
+
+      #home .hero-role {
+        font-size: 2.7rem;
+      }
+
+      .home-image {
+        width: min(78%, 30rem);
+      }
+    }
+
+    @media (max-width: 450px) {
+      #home.home {
+        padding-right: 7%;
+        padding-left: 7%;
+      }
+
+      #home #user-detail-name {
+        font-size: 4.8rem;
+      }
+
+      .hero-kicker {
+        gap: 0.7rem;
+        font-size: 1.15rem;
+      }
+
+      .hero-actions {
+        gap: 1.6rem;
+      }
+
+      .portrait-caption {
+        right: -0.8rem;
+      }
+    }
+
+    /* GitHub stats and contact */
+    #github-stats {
+      margin: 0;
+      padding: 5rem 9%;
+      background: var(--bg-oxford-blue-2);
+    }
+
+    #github-stats .heading {
+      margin: 0 0 3rem;
+    }
+
+    #github-stats > .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding-inline: 0;
+    }
+
+    #github-stats .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 1.6rem;
+      width: 100%;
+    }
+
+    .github-stat-link {
+      display: flex;
+      min-width: 0;
+      align-items: flex-start;
+      justify-content: center;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 0.8rem;
+      background: #0d1117;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .github-stat-link:hover {
+      transform: translateY(-3px);
+      border-color: rgba(221, 90, 221, 0.5);
+    }
+
+    #github-stats .github-stat-link img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: 0.8rem;
+    }
+
+    #contact {
+      position: relative;
+      width: 100%;
+      height: auto;
+      padding: 8rem 9%;
+      overflow: hidden;
+      border-top: 1px solid rgba(0, 238, 255, 0.24);
+      background:
+        linear-gradient(125deg, rgba(0, 238, 255, 0.08), transparent 38%),
+        linear-gradient(305deg, rgba(221, 90, 221, 0.07), transparent 40%),
+        #050607;
+    }
+
+    #contact .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+      align-items: center;
+      gap: 8rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    #contact .contact-kicker,
+    #contact .contact-label {
+      color: #9ba9b6;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    #contact .contact-kicker {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    #contact .contact-kicker span {
+      width: 0.8rem;
+      height: 0.8rem;
+      border-radius: 50%;
+      background: var(--main-color);
+      box-shadow: 0 0 1rem rgba(0, 238, 255, 0.65);
+    }
+
+    #contact .contact-title {
+      margin: 0 0 2rem;
+      color: #fff;
+      font-size: 5.6rem;
+      line-height: 1.08;
+    }
+
+    #contact .contact-title span {
+      color: var(--bg-carolina-blue);
+    }
+
+    #contact .contact-intro {
+      max-width: 42rem;
+      margin: 0;
+      color: #aab4c2;
+      font-size: 1.7rem;
+      line-height: 1.75;
+    }
+
+    #contact .contact-details-wrap {
+      padding-left: 4.5rem;
+      border-left: 1px solid rgba(0, 238, 255, 0.25);
+      text-align: left;
+    }
+
+    #contact .contact-label {
+      margin: 0 0 1.2rem;
+      color: var(--main-color);
+    }
+
+    #contact .contact-details {
+      display: flex;
+      flex-direction: column;
+      margin: 0;
+    }
+
+    #contact .contact-detail {
+      display: flex;
+      width: 100%;
+      align-items: center;
+      gap: 1.3rem;
+      margin: 0;
+      padding: 1.25rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      font-size: 1.55rem;
+      line-height: 1.45;
+      text-decoration: none;
+    }
+
+    #contact a.contact-detail:hover {
+      color: #fff;
+    }
+
+    #contact a.contact-detail:hover .contact-icon,
+    #contact a.contact-detail:focus-visible .contact-icon {
+      background: rgba(0, 238, 255, 0.16);
+      border-color: rgba(0, 238, 255, 0.55);
+    }
+
+    #contact .contact-icon {
+      display: grid;
+      width: 4.2rem;
+      height: 4.2rem;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid rgba(0, 238, 255, 0.22);
+      border-radius: 0.8rem;
+      background: rgba(0, 238, 255, 0.07);
+      color: var(--main-color);
+    }
+
+    #contact .contact-icon i {
+      font-size: 2rem;
+    }
+
+    #contact .contact-detail-copy {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      overflow-wrap: anywhere;
+      color: #e2e8f0;
+    }
+
+    #contact .contact-detail-copy small {
+      margin-bottom: 0.2rem;
+      color: #82909d;
+      font-size: 1.2rem;
+    }
+
+    #contact .contact-social-label {
+      margin-top: 2rem;
+    }
+
+    #contact .contact-socials {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      margin: 0;
+    }
+
+    #contact .contact-socials .project-link {
+      display: inline-flex;
+      width: 4.8rem;
+      height: 4.8rem;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(221, 90, 221, 0.55);
+      border-radius: 50%;
+      color: var(--bg-carolina-blue);
+      transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+
+    #contact .contact-socials .project-link:hover {
+      transform: translateY(-3px);
+      background: var(--bg-carolina-blue);
+      color: #111;
+    }
+
+    #contact .contact-socials .project-link i {
+      margin: 0;
+      color: inherit;
+      font-size: 2.4rem;
+      transform: none;
+      transition: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--main-color);
+      outline-offset: 4px;
+    }
+
+    #contact .contact-socials .project-link:focus-visible {
+      border-radius: 50%;
+    }
+
+    @media (max-width: 991px) {
+      #github-stats {
+        padding: 5rem 5%;
+      }
+
+      #github-stats .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .github-stat-link:last-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 0.8rem);
+      }
+
+      #contact {
+        padding: 7rem 6%;
+      }
+
+      #contact .contact-layout {
+        gap: 4rem;
+      }
+
+      #contact .contact-details-wrap {
+        padding-left: 3rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      #contact {
+        padding: 6rem 7%;
+      }
+
+      #contact .contact-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 3.5rem;
+      }
+
+      #contact .contact-details-wrap {
+        padding: 2.5rem 0 0;
+        border-top: 1px solid rgba(0, 238, 255, 0.25);
+        border-left: 0;
+      }
+
+      #contact .contact-title {
+        font-size: 4.8rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      #github-stats .stats {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .github-stat-link:last-child {
+        grid-column: auto;
+        width: 100%;
+      }
+
+      #contact .contact-detail {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
